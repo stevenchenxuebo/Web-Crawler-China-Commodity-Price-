@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+pandas
+gspread
+google-auth
+playwright
